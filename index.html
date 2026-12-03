@@ -275,6 +275,16 @@ footer{background:#030E1A;color:#9FB6C5;text-align:center;padding:30px 20px 100p
 .wa-btn{pointer-events:auto;position:relative;width:64px;height:64px;border-radius:50%;border:0;background:linear-gradient(140deg,#2EE57A,#1BB458);cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 14px 30px -6px rgba(37,211,102,.6);transition:transform .3s var(--ease)}
 .wa-btn::before{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid var(--wa);animation:pulse 2.4s infinite}
 @keyframes pulse{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.6);opacity:0}}
+/* ---------- Logo: gradiente naranja/dorado en movimiento ---------- */
+.logo-name{display:inline-block;color:#FF7E00;background:linear-gradient(100deg,#FF3D00 0%,#FF7E00 22%,#FFC46B 40%,#FFF4DC 50%,#FFC46B 60%,#FF7E00 78%,#FF3D00 100%);background-size:220% 100%;background-position:0% 50%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:logoGold 6s ease-in-out infinite alternate;filter:drop-shadow(0 0 14px rgba(255,126,0,.35))}
+@keyframes logoGold{0%{background-position:0% 50%}100%{background-position:100% 50%}}
+
+/* ---------- WhatsApp secundario flotante ---------- */
+.wa-btn2{pointer-events:auto;position:relative;width:52px;height:52px;margin:0 6px 14px 0;border-radius:50%;background:linear-gradient(140deg,#0B7C6B,#075E54);border:2px solid rgba(255,255,255,.85);display:flex;align-items:center;justify-content:center;text-decoration:none;box-shadow:0 12px 26px -6px rgba(7,94,84,.65);transition:transform .3s var(--ease),box-shadow .3s}
+.wa-btn2:hover{transform:scale(1.08) rotate(6deg);box-shadow:0 16px 30px -6px rgba(7,94,84,.8)}
+.wa-btn2 .num2{position:absolute;top:-5px;right:-5px;min-width:22px;height:22px;padding:0 5px;border-radius:999px;background:linear-gradient(135deg,var(--or-1),var(--or-2));color:#fff;font-family:'Sora',sans-serif;font-weight:800;font-size:.78rem;line-height:22px;text-align:center;border:2px solid #fff;box-shadow:0 4px 10px -2px rgba(255,90,0,.6)}
+.phone.phone-2{display:flex;width:fit-content;margin:-4px 0 14px}
+
 .wa-btn:hover{transform:scale(1.08) rotate(-6deg)}
 .wa-btn .x{display:none;color:#fff;font-size:1.5rem}
 .wa-btn.open .ic{display:none}.wa-btn.open .x{display:block}.wa-btn.open::before{animation:none;opacity:0}
@@ -351,7 +361,7 @@ footer{background:#030E1A;color:#9FB6C5;text-align:center;padding:30px 20px 100p
 <header id="navbar" class="navbar">
   <div id="nav-backdrop" class="nav-backdrop"></div>
   <div class="nav-container">
-    <a href="#inicio" class="logo" aria-label="MANSERMEN, ir al inicio">MANSERMEN<small>Perforación de pozos</small></a>
+    <a href="#inicio" class="logo" aria-label="MANSERMEN, ir al inicio"><span class="logo-name">MANSERMEN</span><small>Perforación de pozos</small></a>
 
     <button id="menu-toggle" class="hamburger" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-menu"><span></span><span></span><span></span></button>
 
@@ -587,6 +597,7 @@ footer{background:#030E1A;color:#9FB6C5;text-align:center;padding:30px 20px 100p
         <h3>Canales directos</h3>
         <p><strong>WhatsApp / Teléfono:</strong></p>
         <a class="phone" href="https://wa.me/584265467911?text=Hola%20MANSERMEN%2C%20quisiera%20m%C3%A1s%20informaci%C3%B3n." target="_blank" rel="noopener noreferrer"><svg width="26" height="26" fill="#25D366"><use href="#i-wa"/></svg>0426-5467911</a>
+        <a class="phone phone-2" href="https://wa.me/584144845944?text=Hola%20MANSERMEN%2C%20quisiera%20m%C3%A1s%20informaci%C3%B3n." target="_blank" rel="noopener noreferrer"><svg width="26" height="26" fill="#25D366"><use href="#i-wa"/></svg>0414-4845944</a>
         <p style="font-size:.92rem">Síguenos para ver perforaciones y mantenimientos recientes:</p>
         <a href="https://instagram.com/mansermen_perforacionespozos" target="_blank" rel="noopener noreferrer" class="ig-card">
           <span class="ig-circle"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="url(#igGrad)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></span>
@@ -621,6 +632,9 @@ footer{background:#030E1A;color:#9FB6C5;text-align:center;padding:30px 20px 100p
       <a class="wa-opt" href="https://wa.me/584265467911?text=Hola%20MANSERMEN%2C%20quisiera%20hablar%20con%20un%20asesor%20t%C3%A9cnico." target="_blank" rel="noopener noreferrer"><span class="ic">👷</span>Hablar con un asesor<span class="go">→</span></a>
     </div>
   </div>
+  <a class="wa-btn2" href="https://wa.me/584144845944?text=Hola%20MANSERMEN%2C%20quisiera%20m%C3%A1s%20informaci%C3%B3n." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp secundario: 0414-4845944">
+    <svg width="26" height="26" fill="#fff" aria-hidden="true"><use href="#i-wa"/></svg><span class="num2" aria-hidden="true">2</span>
+  </a>
   <button id="wa-toggle" class="wa-btn" aria-label="Contactar por WhatsApp" aria-expanded="false" aria-controls="wa-menu">
     <svg class="ic" width="34" height="34" fill="#fff"><use href="#i-wa"/></svg><span class="x">✕</span>
   </button>
